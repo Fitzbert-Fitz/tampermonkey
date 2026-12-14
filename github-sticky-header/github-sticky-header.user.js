@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         GitHub - Always-visible header
+// @name         GitHub - Sticky header
 // @namespace    local.github.sticky-header
 // @version      1.0.0
 // @description  Keep GitHub's main header and repository navigation visible.
